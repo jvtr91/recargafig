@@ -65,11 +65,14 @@ h2{font-size:26px;letter-spacing:-.02em}
 <p class="gratis">Você começa com <b>2 figurinhas grátis</b> 🎁</p>
 
 <div class="plano hot"><div class="qtd">8<small>FIGURINHAS</small></div><div class="preco"><b>R$5</b><small>começa aqui</small></div></div>
-<a class="btn" href="#" onclick="document.getElementById('promo').style.display='flex';return false">QUERO 8 FIGURINHAS</a>
+<a class="btn" href="#" onclick="return promo('+R$5','20','8','São 3 a mais que o pacote de 17 pelo mesmo preço!','https://is.gd/comprafig20','SIM! QUERO 20 POR R$10','https://is.gd/comprafig8','Não, quero só as 8 por R$5')">QUERO 8 FIGURINHAS</a>
 
 <div class="plano"><div class="qtd">17<small>FIGURINHAS</small></div><div class="preco"><b>R$10</b><small>mais que o dobro</small></div></div>
-<div class="plano breve"><div class="qtd">35<small>FIGURINHAS</small></div><div class="preco"><b>R$20</b><small>em breve</small></div></div>
-<div class="plano breve"><div class="qtd">65<small>FIGURINHAS</small></div><div class="preco"><b>R$35</b><small>em breve</small></div></div>
+<a class="btn" href="#" onclick="return promo('+R$10','35','17','Mais que o dobro de figurinhas!','https://is.gd/comprafig35','SIM! QUERO 35 POR R$20','https://is.gd/comprafig17','Não, quero só as 17 por R$10')">QUERO 17 FIGURINHAS</a>
+<div class="plano"><div class="qtd">35<small>FIGURINHAS</small></div><div class="preco"><b>R$20</b><small>o favorito</small></div></div>
+<a class="btn" href="#" onclick="return promo('+R$15','65','35','Quase o dobro de figurinhas!','https://is.gd/comprafig65','SIM! QUERO 65 POR R$35','https://is.gd/comprafig35','Não, quero só as 35 por R$20')">QUERO 35 FIGURINHAS</a>
+<div class="plano"><div class="qtd">65<small>FIGURINHAS</small></div><div class="preco"><b>R$35</b><small>melhor custo</small></div></div>
+<a class="btn" href="https://is.gd/comprafig65">QUERO 65 FIGURINHAS</a>
 
 <div class="aviso">⚠️ <b>Atenção:</b> figurinha pelo link do TikTok ou Instagram custa <b>2 créditos</b>. Mandando o vídeo direto no grupo, custa só <b>1 crédito</b>.<br><br>A figurinha será enviada <b>NO GRUPO</b> — só recebe quem estiver no grupo. Entra no grupo antes de criar.</div>
 <p class="rodape">Pagamento seguro via Pix, cartão ou boleto.</p>
@@ -81,11 +84,18 @@ h2{font-size:26px;letter-spacing:-.02em}
 <a class="x" href="#" onclick="document.getElementById('promo').style.display='none';return false">✕</a>
 <div class="gift">🎁</div>
 <h2>Espera! Leva mais?</h2>
-<p>Por só <b>+R$5</b> você leva <b>20 figurinhas</b> em vez de 8.<br><b>São 3 a mais que o pacote de 17 pelo mesmo preço!</b></p>
-<a class="btn" href="https://is.gd/comprafig20">SIM! QUERO 20 POR R$10</a>
-<a class="nao" href="https://is.gd/comprafig8">Não, quero só as 8 por R$5</a>
+<p id="promo-texto"></p>
+<a class="btn" id="promo-sim" href="#">SIM!</a>
+<a class="nao" id="promo-nao" href="#">Não</a>
 </div>
 </div>
 </div>
+<script>
+function promo(extra,qtd,base,frase,simUrl,simTxt,naoUrl,naoTxt){
+document.getElementById('promo-texto').innerHTML='Por só <b>'+extra+'</b> você leva <b>'+qtd+' figurinhas</b> em vez de '+base+'.<br><b>'+frase+'</b>';
+var sim=document.getElementById('promo-sim');sim.href=simUrl;sim.textContent=simTxt;
+var nao=document.getElementById('promo-nao');nao.href=naoUrl;nao.textContent=naoTxt;
+document.getElementById('promo').style.display='flex';return false}
+</script>
 </body>
 </html>
