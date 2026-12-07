@@ -22,7 +22,7 @@ a.btn{display:block;text-align:center;background:#00a86b;color:#fff;text-decorat
 .soon{opacity:.45}
 .aviso{margin-top:18px;background:#fff8df;border:1px solid #ecd27a;color:#6d5710;border-radius:18px;padding:16px;line-height:1.5;font-size:14px}
 .rodape{text-align:center;color:#7a9186;font-size:13px;margin-top:22px}
-</style></head><body>
+@keyframes pulso{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}a.btn{animation:pulso 1.6s ease-in-out infinite}@keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}.step{animation:flutua 3s ease-in-out infinite}.step:nth-child(2){animation-delay:.4s}.step:nth-child(3){animation-delay:.8s}</style></head><body>
 <header class="hero"><div class="logo">FIGURINHAS <span>COM SOM</span></div>
 <h1>Recarregue e continue <em>criando.</em></h1>
 <p>Créditos para transformar vídeos em figurinhas com o áudio original no WhatsApp.</p>
@@ -31,10 +31,18 @@ a.btn{display:block;text-align:center;background:#00a86b;color:#fff;text-decorat
 <main class="wrap"><section class="panel">
 <h2>Escolha seu pacote</h2><p class="free">Você começa com <b>2 figurinhas grátis</b> 🎁</p>
 <div class="plan hot"><div class="qtd">8<small>FIGURINHAS</small></div><div class="preco"><b>R$5</b><small>começa aqui</small></div></div>
-<a class="btn" href="https://pay.kiwify.com.br/jnBbatR">QUERO 8 FIGURINHAS</a>
-<div class="plan soon"><div class="qtd">17<small>FIGURINHAS</small></div><div class="preco"><b>R$10</b><small>em breve</small></div></div>
+<a class="btn" href="#" onclick="document.getElementById('promo').style.display='flex';return false">QUERO 8 FIGURINHAS</a>
+<div class="plan"><div class="qtd">17<small>FIGURINHAS</small></div><div class="preco"><b>R$10</b><small>mais que o dobro</small></div></div>
 <div class="plan soon"><div class="qtd">35<small>FIGURINHAS</small></div><div class="preco"><b>R$20</b><small>em breve</small></div></div>
 <div class="plan soon"><div class="qtd">65<small>FIGURINHAS</small></div><div class="preco"><b>R$35</b><small>em breve</small></div></div>
 <div class="aviso">⚠️ <b>Atenção:</b> figurinha pelo link do TikTok ou Instagram custa <b>2 créditos</b>. Mandando o vídeo direto no grupo, custa só <b>1 crédito</b>.<br><br>A figurinha será enviada <b>NO GRUPO</b> — só recebe quem estiver no grupo. Entra no grupo antes de criar.</div>
 </section><p class="rodape">Pagamento seguro via Pix, cartão ou boleto.</p></main>
+<div id="promo" style="display:none;position:fixed;inset:0;background:rgba(4,30,22,.72);z-index:99;align-items:center;justify-content:center;padding:20px">
+<div style="background:#fff;border-radius:26px;padding:28px 22px;max-width:420px;width:100%;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.35)">
+<div style="font-size:44px">🎁</div>
+<h2 style="margin:8px 0">Espera! Leva mais?</h2>
+<p style="color:#5d7469;line-height:1.5">Por só <b style="color:#07865d">+R$5</b> você leva <b>17 figurinhas</b> em vez de 8. Mais que o dobro!</p>
+<a id="promoSim" class="btn" href="https://pay.kiwify.com.br/sGHYzLd">SIM! QUERO 17 POR R$10</a>
+<a href="https://pay.kiwify.com.br/jnBbatR" style="display:block;margin-top:16px;color:#5d7469;font-size:14px">Não, quero só as 8 por R$5</a>
+</div></div>
 </body></html>
