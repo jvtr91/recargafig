@@ -22,7 +22,17 @@ a.btn{display:block;text-align:center;background:#00a884;color:#fff;text-decorat
 .soon{opacity:.45}
 .aviso{margin-top:18px;background:#2a2110;border:1px solid #6d5710;color:#f5d67b;border-radius:18px;padding:16px;line-height:1.5;font-size:14px}
 .rodape{text-align:center;color:#8696a0;font-size:13px;margin-top:22px}
-@keyframes pulso{0%,100%{transform:scale(1)}50%{transform:scale(1.02)}}a.btn{animation:pulso 2.4s ease-in-out infinite}@keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}.step{animation:flutua 3s ease-in-out infinite}.step:nth-child(2){animation-delay:.4s}.step:nth-child(3){animation-delay:.8s}</style></head><body>
+@keyframes pulso{0%,100%{transform:scale(1)}50%{transform:scale(1.02)}}a.btn{animation:pulso 2.4s ease-in-out infinite}@keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}.step{animation:flutua 3s ease-in-out infinite}.step:nth-child(2){animation-delay:.4s}.step:nth-child(3){animation-delay:.8s}
+body{min-height:100dvh;display:grid;place-items:center;padding:22px 14px;background:radial-gradient(700px 500px at 15% 10%,rgba(0,168,132,.35),transparent 60%),radial-gradient(700px 500px at 85% 90%,rgba(255,94,138,.28),transparent 60%),radial-gradient(500px 400px at 85% 10%,rgba(91,46,229,.35),transparent 60%),#070d11;overflow:hidden}
+.bgfx{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.bgfx span{position:absolute;font-size:44px;opacity:.5;filter:drop-shadow(0 10px 24px rgba(0,0,0,.5));animation:flutua 5s ease-in-out infinite}
+.bgfx span:nth-child(1){left:6%;top:12%}.bgfx span:nth-child(2){right:7%;top:18%;animation-delay:.7s;font-size:56px}.bgfx span:nth-child(3){left:10%;bottom:14%;animation-delay:1.2s}.bgfx span:nth-child(4){right:10%;bottom:10%;animation-delay:.4s;font-size:38px}.bgfx span:nth-child(5){left:22%;top:6%;animation-delay:1.6s;font-size:30px}.bgfx span:nth-child(6){right:24%;bottom:5%;animation-delay:2s;font-size:30px}
+.phone{width:min(430px,100%);height:min(920px,94dvh);background:#0b141a;border:11px solid #23272b;border-radius:50px;overflow:hidden;position:relative;box-shadow:0 40px 100px rgba(0,0,0,.65),0 0 0 2px #3a4147,0 0 80px rgba(0,168,132,.25);z-index:1}
+.notch{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:118px;height:25px;background:#000;border-radius:20px;z-index:6}
+.screen{height:100%;overflow-y:auto;scrollbar-width:none}.screen::-webkit-scrollbar{display:none}
+.hero{padding-top:52px}h1{font-size:44px}
+@media(max-width:520px){body{padding:0}.phone{width:100%;height:100dvh;border:0;border-radius:0;box-shadow:none}.notch{display:none}.hero{padding-top:34px}.bgfx{display:none}}
+</style></head><body><div class="bgfx"><span>🔊</span><span>🎁</span><span>🎬</span><span>💬</span><span>✨</span><span>🎉</span></div><div class="phone"><div class="notch"></div><div class="screen">
 <header class="hero"><div class="logo">FIGURINHAS <span>COM SOM</span></div>
 <h1>Recarregue e continue <em>criando.</em></h1>
 <p>Créditos para transformar vídeos em figurinhas com o áudio original no WhatsApp.</p>
@@ -36,8 +46,8 @@ a.btn{display:block;text-align:center;background:#00a884;color:#fff;text-decorat
 <div class="plan soon"><div class="qtd">35<small>FIGURINHAS</small></div><div class="preco"><b>R$20</b><small>em breve</small></div></div>
 <div class="plan soon"><div class="qtd">65<small>FIGURINHAS</small></div><div class="preco"><b>R$35</b><small>em breve</small></div></div>
 <div class="aviso">⚠️ <b>Atenção:</b> figurinha pelo link do TikTok ou Instagram custa <b>2 créditos</b>. Mandando o vídeo direto no grupo, custa só <b>1 crédito</b>.<br><br>A figurinha será enviada <b>NO GRUPO</b> — só recebe quem estiver no grupo. Entra no grupo antes de criar.</div>
-</section><p class="rodape">Pagamento seguro via Pix, cartão ou boleto.</p></main>
-<div id="promo" style="display:none;position:fixed;inset:0;background:rgba(11,20,26,.82);z-index:99;align-items:center;justify-content:center;padding:20px">
+</section><p class="rodape">Pagamento seguro via Pix, cartão ou boleto.</p></main></div>
+<div id="promo" style="display:none;position:absolute;inset:0;background:rgba(11,20,26,.82);z-index:99;align-items:center;justify-content:center;padding:20px">
 <div style="background:#202c33;color:#e9edef;border-radius:26px;padding:28px 22px;max-width:420px;width:100%;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.35)">
 <a id="promoX" href="#" onclick="document.getElementById('promo').style.display='none';return false" style="float:right;font-size:26px;color:#8696a0;text-decoration:none;font-weight:900">✕</a><div style="font-size:44px">🎁</div>
 <h2 style="margin:8px 0">Espera! Leva mais?</h2>
@@ -45,4 +55,4 @@ a.btn{display:block;text-align:center;background:#00a884;color:#fff;text-decorat
 <a id="promoSim" class="btn" href="https://pay.kiwify.com.br/L4auXzU">SIM! QUERO 20 POR R$10</a>
 <a href="https://pay.kiwify.com.br/jnBbatR" style="display:block;margin-top:16px;color:#8696a0;font-size:14px">Não, quero só as 8 por R$5</a>
 </div></div>
-</body></html>
+</div></body></html>
