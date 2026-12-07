@@ -1,41 +1,49 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Figurinhas com Som — Recarregar créditos</title>
 <style>
-*{box-sizing:border-box}body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#0b141a;color:#e9edef}
-.wrap{max-width:520px;margin:0 auto;padding:30px 18px 44px;text-align:center}
-.badge{display:inline-block;background:rgba(0,168,132,.16);color:#00d9a5;border:1px solid #00a884;font-weight:700;font-size:13px;padding:7px 16px;border-radius:999px}
-h1{font-size:36px;line-height:1.12;margin:18px 0 10px}h1 span{color:#00d9a5}
-.sub{color:#aebac1;font-size:17px;margin:0 0 24px}
-.chat{background:#111b21;border:1px solid #233138;border-radius:20px;padding:18px 14px;margin-bottom:28px;text-align:left;box-shadow:0 16px 40px rgba(0,0,0,.45)}
-.bolha{background:#1f2c34;border-radius:12px;padding:10px 14px;max-width:84%;margin:8px 0;font-size:15px}
-.bolha.eu{background:#005c4b;margin-left:auto}
-.fig{font-size:68px;text-align:center;padding:6px 0}
-.som{color:#00d9a5;font-weight:700;font-size:14px}
-h2{font-size:25px;margin:6px 0 4px}.sub2{color:#aebac1;margin:0 0 20px}
-.card{background:#111b21;border:1px solid #233138;border-radius:20px;padding:24px 18px;margin:16px 0;position:relative}
-.card.destaque{border:2px solid #00a884;box-shadow:0 0 0 4px rgba(0,168,132,.15),0 18px 44px rgba(0,0,0,.5)}
-.tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:#00a884;color:#fff;font-size:12px;font-weight:800;padding:5px 14px;border-radius:999px;white-space:nowrap}
-.preco{font-size:46px;font-weight:900}.qtd{font-size:18px;margin:2px 0 18px;color:#aebac1}.qtd b{color:#00d9a5}
-a.btn{display:block;background:linear-gradient(180deg,#00d9a5,#00a884);color:#06231c;text-decoration:none;font-weight:900;font-size:19px;padding:17px;border-radius:14px;box-shadow:0 10px 26px rgba(0,168,132,.4)}
-a.btn:active{transform:scale(.98)}
-.soon{opacity:.55}.soon a.btn{background:#233138;color:#aebac1;box-shadow:none;pointer-events:none}
-.aviso{background:rgba(242,217,140,.1);border:1px solid #6b5a1e;border-radius:14px;padding:15px 16px;font-size:14px;color:#f2d98c;margin:24px 0;text-align:left}
-.rodape{color:#7a8a93;font-size:13px}
+*{box-sizing:border-box}body{font-family:Inter,system-ui,-apple-system,sans-serif;margin:0;color:#eaf6f3;background:#050807;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 400px at 80% -10%,rgba(0,255,190,.28),transparent 60%),radial-gradient(500px 380px at -10% 30%,rgba(0,140,255,.20),transparent 60%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:auto,auto,44px 44px,44px 44px;pointer-events:none}
+.wrap{position:relative;max-width:560px;margin:0 auto;padding:34px 18px 48px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.18em;color:#8ff5d2;font-weight:800}
+.dot{width:9px;height:9px;border-radius:50%;background:#00ffa3;box-shadow:0 0 18px #00ffa3;display:inline-block;margin-right:8px}
+h1{font-size:52px;line-height:.98;letter-spacing:-.04em;margin:34px 0 14px}
+h1 span{background:linear-gradient(90deg,#00ffa3,#00c2ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#a9c4bc;font-size:18px;line-height:1.5;margin:0 0 26px}
+.phone{background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.03));border:1px solid rgba(143,245,210,.35);border-radius:28px;padding:20px;backdrop-filter:blur(14px);box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.15)}
+.cmd{font-family:ui-monospace,monospace;color:#8ff5d2;background:rgba(0,0,0,.35);border:1px solid rgba(143,245,210,.25);padding:12px 14px;border-radius:14px}
+.wave{display:flex;gap:5px;align-items:center;height:74px;margin:20px 4px}
+.wave i{flex:1;background:linear-gradient(180deg,#00ffa3,#00c2ff);border-radius:99px;animation:p 1.1s ease-in-out infinite alternate}
+@keyframes p{from{transform:scaleY(.45)}to{transform:scaleY(1)}}
+.ready{display:flex;justify-content:space-between;align-items:center;color:#dffcf2}
+.ready b{font-size:20px}.pill{border:1px solid #00ffa3;color:#00ffa3;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:800}
+h2{font-size:30px;letter-spacing:-.03em;margin:38px 0 6px}.sub2{color:#a9c4bc;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.025));border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:22px 16px;position:relative;backdrop-filter:blur(12px)}
+.card.hot{border-color:#00ffa3;box-shadow:0 0 0 1px #00ffa3,0 24px 60px rgba(0,255,163,.16)}
+.tag{position:absolute;top:-11px;left:16px;background:#00ffa3;color:#03251a;font-size:11px;font-weight:900;letter-spacing:.08em;padding:5px 10px;border-radius:999px}
+.preco{font-size:42px;font-weight:950;letter-spacing:-.04em}.qtd{color:#a9c4bc;margin:4px 0 18px}.qtd b{color:#00ffa3;font-size:19px}
+a.btn{display:block;text-align:center;background:linear-gradient(90deg,#00ffa3,#00c2ff);color:#03251a;text-decoration:none;font-weight:950;padding:15px 10px;border-radius:14px}
+.soon{opacity:.48}.soon a.btn{background:rgba(255,255,255,.12);color:#cfe5de;pointer-events:none}
+.aviso{margin-top:22px;border:1px solid rgba(255,214,102,.45);background:rgba(255,214,102,.08);color:#ffe9a8;border-radius:18px;padding:16px;line-height:1.5;font-size:14px}
+.rodape{text-align:center;color:#7d968e;font-size:13px;margin-top:24px}
+@media(max-width:430px){h1{font-size:44px}.grid{grid-template-columns:1fr 1fr}.preco{font-size:34px}}
 </style></head><body><div class="wrap">
-<span class="badge">🎵 FIGURINHAS COM ÁUDIO NO WHATSAPP</span>
-<h1>Cria tua figurinha <span>com som</span> em segundos</h1>
-<p class="sub">Manda o vídeo no grupo e o bot devolve a figurinha com o áudio original, até 10 segundos.</p>
-<div class="chat">
-<div class="bolha eu">/fig 🎬 <i>vídeo enviado</i></div>
-<div class="bolha"><div class="fig">😂</div><div class="som">▶ 🔊 Som da figurinha</div></div>
-<div class="bolha">Sua figurinha está pronta. Quer criar a sua? Escreve <b>/menu</b></div>
+<div class="top"><span><i class="dot"></i>FIGURINHAS COM SOM</span><span>WHATSAPP</span></div>
+<h1>Sua figurinha.<br><span>Com som.</span><br>Em segundos.</h1>
+<p class="sub">Manda o vídeo no grupo, o bot processa e devolve a figurinha com o áudio original, até 10 segundos.</p>
+<div class="phone">
+<div class="cmd">/fig&nbsp; 🎬 vídeo enviado</div>
+<div class="wave" aria-hidden="true"><i style="height:30%"></i><i style="height:65%;animation-delay:.1s"></i><i style="height:95%;animation-delay:.2s"></i><i style="height:55%;animation-delay:.3s"></i><i style="height:85%;animation-delay:.4s"></i><i style="height:40%;animation-delay:.5s"></i><i style="height:75%;animation-delay:.6s"></i><i style="height:100%;animation-delay:.7s"></i><i style="height:50%;animation-delay:.8s"></i><i style="height:70%;animation-delay:.9s"></i></div>
+<div class="ready"><b>🔊 Figurinha pronta</b><span class="pill">ÁUDIO ORIGINAL</span></div>
 </div>
-<h2>Recarrega teus créditos</h2>
+<h2>Recarregar créditos</h2>
 <p class="sub2">Você começa com <b>2 figurinhas grátis</b> 🎁</p>
-<div class="card destaque"><span class="tag">COMEÇA POR AQUI</span><div class="preco">R$5</div><div class="qtd"><b>8 figurinhas</b> com som</div><a class="btn" href="https://pay.kiwify.com.br/jnBbatR">QUERO RECARREGAR</a></div>
-<div class="card soon"><div class="preco">R$10</div><div class="qtd"><b>17 figurinhas</b> com som</div><a class="btn">EM BREVE</a></div>
-<div class="card soon"><div class="preco">R$20</div><div class="qtd"><b>35 figurinhas</b> com som</div><a class="btn">EM BREVE</a></div>
-<div class="card soon"><div class="preco">R$35</div><div class="qtd"><b>65 figurinhas</b> com som</div><a class="btn">EM BREVE</a></div>
+<div class="grid">
+<div class="card hot"><span class="tag">COMEÇA AQUI</span><div class="preco">R$5</div><div class="qtd"><b>8</b> figurinhas com som</div><a class="btn" href="https://pay.kiwify.com.br/jnBbatR">RECARREGAR</a></div>
+<div class="card soon"><div class="preco">R$10</div><div class="qtd"><b>17</b> figurinhas com som</div><a class="btn">EM BREVE</a></div>
+<div class="card soon"><div class="preco">R$20</div><div class="qtd"><b>35</b> figurinhas com som</div><a class="btn">EM BREVE</a></div>
+<div class="card soon"><div class="preco">R$35</div><div class="qtd"><b>65</b> figurinhas com som</div><a class="btn">EM BREVE</a></div>
+</div>
 <div class="aviso">⚠️ <b>Atenção:</b> figurinha pelo link do TikTok ou Instagram custa <b>2 créditos</b>. Mandando o vídeo direto no grupo, custa só <b>1 crédito</b>.<br><br>A figurinha será enviada <b>NO GRUPO</b> — só recebe quem estiver no grupo. Entra no grupo antes de criar.</div>
 <p class="rodape">Pagamento seguro via Pix, cartão ou boleto.</p>
 </div></body></html>
